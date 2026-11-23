@@ -1,9 +1,0 @@
-hello!
-thanks for looking at this file
-our issues is that because only I was develop this Azen
-but I'm only 12 years old,don't really understand how to code
-I'm now struggle to build a ISO file
-if you are interest about this part or know how to do
-you can use the vmx file in VMware workstaion to pack
-or just contact me with my email: zitingliang18@gmail.com   (sorry if I don't usually check the mail)
-really thanks for reading this!
