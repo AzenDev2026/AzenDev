@@ -2,8 +2,9 @@
 
 > A modern Linux distribution and software ecosystem for modern laptop.
 
-Azen is a project under **白企 Whitent**, organized as two product lines:
-the **NVazen / Azen** operating system and the **Azen Dynamic** software ecosystem.
+Azen is a project under **白企 Whitent**, organized into three product lines:
+the **NVazen / Azen** operating system, the **NVDE** desktop environment and the
+**Azen Dynamic** software ecosystem.
 <img width="2560" height="1600" alt="Screenshot_20261112_213157" src="https://github.com/user-attachments/assets/b2933727-1f5c-4625-8263-c56d441730b1" />
 
 
@@ -24,32 +25,29 @@ the **NVazen / Azen** operating system and the **Azen Dynamic** software ecosyst
 | Organization | **白企 Whitent** | The parent organization |
 | Project | **Azen** | The main project |
 | Product Line 1 | **NVazen / Azen** | Linux distribution based on Arch Linux |
-| Product Line 2 | **Azen Dynamic** | Software ecosystem maintained by Azen |
+| Product Line 2 | **NVDE** | Wayland-only desktop environment built on KWin and Quickshell |
+| Product Line 3 | **Azen Dynamic** | Software ecosystem maintained by Azen |
 
 ---
 
 ##  What is Azen?
 
-Azen is a project with two parts:
+Azen is a project with three parts:
 
 | Part | Description |
 |------|-------------|
 | **Azen Linux / NVazen** | A Linux distribution based on Arch Linux, focused on elegance and performance |
-| **Azen Dynamic** | Software ecosystem including ALRM, ALPRM, AlreSearch, Wtml, and KDE Setting Shell |
+| **NVDE** | A Wayland-only desktop environment built on KWin and Quickshell. [Source](https://github.com/AzenDev2026/NVDE) · [Website](https://azen.dev/nvde.html) |
+| **Azen Dynamic** | Software ecosystem including terminal, settings shell, panel widgets and system tools |
 
 ---
 
-##  Latest Release
+##  Latest Releases
 
-**NVazen Rolling**
-
-Built on Arch Linux, featuring:
-
-- Upgraded ALRM technology (C++ edition)
-- Modern UI with soft rounded corners
-- App Nap & safe sleep-mode selection
-- Privacy-first: no telemetry
-
+- **NVDE 0.5.0** — 2026-12-24. Wayland-only desktop environment built on KWin and Quickshell: desktop icons with right-click file actions, resizable Task Menu, Phone/System side panel, Task View, snap layouts and NVDE lock screen. [Source](https://github.com/AzenDev2026/NVDE) · [Website](https://azen.dev/nvde.html)
+- **nvkzen 1 — 2026.12.22** — terminal live installer (1.3 GB): Linux + Btrfs, numbered Wi-Fi selection, full KDE desktop after installation. [Download](https://azen.dev/downloads)
+- **NVazen Linux LTSC 1 — 2026.12.12** — long-term edition with KDE Plasma 6.8, the Linux LTS kernel, the Azen app suite and Plasma Login. [Download](https://azen.dev/downloads)
+- **NVazen Linux Rolling 2026.11.27** — offline installer edition of the rolling release. [Download](https://azen.dev/downloads)
 
 ---
 
@@ -64,6 +62,7 @@ Built on Arch Linux, featuring:
 | **NAAP** — App Nap technology (successor of ALRM / ALPRM) | [AzenDev2026/NAAP](https://github.com/AzenDev2026/NAAP) |
 | **DeepTerminal** — Qt terminal tool | [AzenDev2026/DeepTerminal](https://github.com/AzenDev2026/DeepTerminal) |
 | **NVazen Settings** — Windows 11-style KDE settings shell | [AzenDev2026/NVazenSettings](https://github.com/AzenDev2026/NVazenSettings) |
+| **NVDE** — Wayland-only desktop environment built on KWin and Quickshell | [AzenDev2026/NVDE](https://github.com/AzenDev2026/NVDE) |
 | **sysfetch** — system info terminal tool | [AzenDev2026/sysfetch](https://github.com/AzenDev2026/sysfetch) |
 
 See [AzenDynamic/README.md](AzenDynamic/README.md) for the full archive map.
@@ -90,6 +89,7 @@ GPLv3 — see [LICENSE](LICENSE)
 ##  Contact
 
 -  Website: [azen.dev](https://azen.dev)
+-  NVDE: [azen.dev/nvde.html](https://azen.dev/nvde.html)
 -  Email: zitingliang18@gmail.com
 -  GitHub: [AzenDev2026/AzenDev](https://github.com/AzenDev2026/AzenDev)
 
